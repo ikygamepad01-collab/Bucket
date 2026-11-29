@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Strawberry Pink Flower Bucket</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Layar Kunci PIN -->
+  <section class="lock-screen" id="lock-screen" aria-label="Kunci PIN">
+    <div class="lock-card">
+      <div class="lock-icon">🍓🔒</div>
+      <h2>Secret Flower Bucket</h2>
+      <p class="lock-hint">Masukkan kata sandi rahasia untuk membuka buket bunganya:</p>
+
+      <form id="pin-form" autocomplete="off">
+        <input
+          type="password"
+          id="pin-input"
+          placeholder="Ketik password..."
+          required
+        />
+        <button type="submit" class="btn-unlock">Buka Buket 🌸</button>
+      </form>
+
+      <p class="lock-feedback" id="lock-feedback" aria-live="polite"></p>
+      <button type="button" class="btn-clue" id="clue-btn">Butuh petunjuk?</button>
+    </div>
+  </section>
+
+  <!-- Halaman Utama Bucket Bunga -->
+  <main class="bucket-app hidden" id="bucket-app">
+    <header class="header">
+      <span class="badge">🍓 Sweet Edition</span>
+      <h1>Strawberry Pink Bucket</h1>
+      <p class="subtitle">Rangkai buket bunga pink dengan ornamen stroberi manis.</p>
+    </header>
+
+    <div class="controls">
+      <button type="button" data-item="🍓" data-name="Stroberi Segar">+ 🍓 Stroberi</button>
+      <button type="button" data-item="🌸" data-name="Bunga Sakura">+ 🌸 Sakura</button>
+      <button type="button" data-item="🌷" data-name="Tulip Pink">+ 🌷 Tulip</button>
+      <button type="button" data-item="🌺" data-name="Hibiscus">+ 🌺 Hibiscus</button>
+      <button type="button" data-item="🎀" data-name="Pita Kecil">+ 🎀 Pita</button>
+      <button type="button" id="clear-btn" class="btn-secondary">Reset</button>
+    </div>
+
+    <section class="bucket-stage" aria-label="Bucket Bunga Pink">
+      <div class="flowers-area" id="flowers-area">
+        <span class="empty-hint">Klik tombol di atas untuk mulai merangkai 🌸🍓</span>
+      </div>
+
+      <div class="bucket-wrapper">
+        <div class="bucket-rim"></div>
+        <div class="bucket-body">
+          <div class="ribbon-bow">🎀</div>
+          <div class="bucket-label">
+            <span>🍓 BERRY & BLOOM 🍓</span>
+          </div>
+          <div class="strawberry-dots">
+            <span>🍓</span><span>🌸</span><span>🍓</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="note-box">
+      <label for="card-note">Kartu Ucapan di Bucket:</label>
+      <input type="text" id="card-note" placeholder="Tulis pesan singkat..." maxlength="60" />
+      <p class="note-preview" id="note-preview">"Untuk hari yang manis seperti stroberi 🍓"</p>
+    </div>
+
+    <ul class="flower-log" id="flower-log"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
